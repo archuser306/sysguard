@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.bak*
+reports/
+state/
+last_*.json
+!config.example.json
